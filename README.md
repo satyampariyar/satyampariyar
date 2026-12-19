@@ -20,18 +20,18 @@ handoff problem in high-stakes infrastructure.
 human-owned Markdown vaults. It gives AI agents reliable routes, bounded write
 authority, source-backed knowledge workflows, and deterministic validation
 without owning execution or orchestration.<br>
-→ [github.com/pariyar07/ariadne](https://github.com/pariyar07/ariadne)
+→ [github.com/satyampariyar/ariadne](https://github.com/satyampariyar/ariadne)
 
 **Kybernetes:** Open-source, runtime-adaptive steering layer and portable
 control contract for hard agentic work. It helps agents hold goals, choose
 proportionate control, preserve durable state, bound delegation, verify
-completion, and recover across turns and runtimes.<br>→ [github.com/pariyar07/kybernetes](https://github.com/pariyar07/kybernetes)
+completion, and recover across turns and runtimes.<br>→ [github.com/satyampariyar/kybernetes](https://github.com/satyampariyar/kybernetes)
 
 **Architekton:** Open source system for helping repositories establish,
 maintain, apply, and audit reviewable engineering practice. It makes guidance,
 evidence, gaps, and conflicts inspectable without confusing advice with
 enforcement.  
-→ [github.com/pariyar07/architekton](https://github.com/pariyar07/architekton)
+→ [github.com/satyampariyar/architekton](https://github.com/satyampariyar/architekton)
 
 ---
 
@@ -45,6 +45,8 @@ actually teaches you.
 
 ### Elsewhere
 
-[X](https://x.com/SPariyar07) ·
-[LinkedIn](https://www.linkedin.com/in/satyam-pariyar) ·
+[X](https://x.com/satyampariyar_) ·
+[LinkedIn](https://www.linkedin.com/in/satyampariyar) ·
+[YouTube](https://www.youtube.com/@satyam.pariyar) ·
+[Instagram](https://www.instagram.com/satyampariyar_) ·
 [hello@satyampariyar.com](mailto:hello@satyampariyar.com)
