@@ -1,52 +1,19 @@
-# Satyam Pariyar
+# Hi, I'm Satyam Pariyar
 
-Full-stack with infrastructure depth. I work across backend, frontend, and
-cloud/DevOps, with a bias toward systems that are correct before they're clever.
-I cover the full delivery surface: APIs, distributed systems, CI/CD, observability, 
-and cloud infra.
+**Software builder. Opinions on tech, AI and agents.**
 
-Currently: engineering an AI SRE agent that diagnoses Kubernetes issues,
-generates remediation PRs, and earns execution authority incrementally.
-The core thesis: autonomous infra ops needs to build trust before it takes action.
-
----
+I'm a founding engineer at [Scoutflo](https://scoutflo.com), building an AI SRE agent that diagnoses Kubernetes issues, writes remediation PRs and earns execution authority step by step. I work across backend, frontend and cloud infrastructure, and I like systems that are correct before they're clever.
 
 ### What I'm working on
 
-**AI SRE:** Autonomous Kubernetes operations. Focused on the human-AI
-handoff problem in high-stakes infrastructure.
+- **[Ariadne](https://github.com/satyampariyar/ariadne)**: open-source, runtime-agnostic knowledge layer for human-owned Markdown vaults. Gives AI agents reliable routes, bounded write authority and deterministic validation.
+- **[Kybernetes](https://github.com/satyampariyar/kybernetes)**: open-source steering layer and portable control contract for hard agentic work. Helps agents hold goals, bound delegation, verify completion and recover across turns.
+- **[Architekton](https://github.com/satyampariyar/architekton)**: open-source system that helps repositories establish, apply and audit reviewable engineering practice.
 
-**Ariadne:** Open-source, runtime-agnostic knowledge layer for durable,
-human-owned Markdown vaults. It gives AI agents reliable routes, bounded write
-authority, source-backed knowledge workflows, and deterministic validation
-without owning execution or orchestration.<br>
-→ [github.com/satyampariyar/ariadne](https://github.com/satyampariyar/ariadne)
+### Writing and videos
 
-**Kybernetes:** Open-source, runtime-adaptive steering layer and portable
-control contract for hard agentic work. It helps agents hold goals, choose
-proportionate control, preserve durable state, bound delegation, verify
-completion, and recover across turns and runtimes.<br>→ [github.com/satyampariyar/kybernetes](https://github.com/satyampariyar/kybernetes)
+Essays on fundamentals, systems thinking and what building software teaches you at [satyampariyar.com](https://satyampariyar.com). Short videos on how AI really works on [Instagram](https://www.instagram.com/satyampariyar_) and [YouTube](https://www.youtube.com/@satyam.pariyar).
 
-**Architekton:** Open source system for helping repositories establish,
-maintain, apply, and audit reviewable engineering practice. It makes guidance,
-evidence, gaps, and conflicts inspectable without confusing advice with
-enforcement.  
-→ [github.com/satyampariyar/architekton](https://github.com/satyampariyar/architekton)
+### Find me
 
----
-
-### Writing
-
-Essays on fundamentals, systems thinking, and what building software
-actually teaches you.  
-→ [satyampariyar.com](https://satyampariyar.com)
-
----
-
-### Elsewhere
-
-[X](https://x.com/satyampariyar_) ·
-[LinkedIn](https://www.linkedin.com/in/satyampariyar) ·
-[YouTube](https://www.youtube.com/@satyam.pariyar) ·
-[Instagram](https://www.instagram.com/satyampariyar_) ·
-[hello@satyampariyar.com](mailto:hello@satyampariyar.com)
+[Website](https://satyampariyar.com) · [X](https://x.com/satyampariyar_) · [LinkedIn](https://www.linkedin.com/in/satyampariyar) · [YouTube](https://www.youtube.com/@satyam.pariyar) · [Instagram](https://www.instagram.com/satyampariyar_) · [hello@satyampariyar.com](mailto:hello@satyampariyar.com)
