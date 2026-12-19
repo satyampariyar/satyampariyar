@@ -2,7 +2,7 @@
 
 **Software builder. Opinions on tech, AI and agents.**
 
-I'm a founding engineer at Scoutflo, building an AI SRE agent that diagnoses Kubernetes issues, writes remediation PRs and earns execution authority step by step. I work across backend, frontend and cloud infrastructure, and I like systems that are correct before they're clever.
+I'm a founding engineer at Scoutflo, building an AI SRE agent that diagnoses production issues, finds RCAs, writes remediation and earns execution authority step by step. I work across backend, frontend and cloud infrastructure, and I like systems that are correct before they're clever.
 
 ### What I'm working on
 
